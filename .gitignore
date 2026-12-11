@@ -1,0 +1,30 @@
+# Secrets and local Streamlit credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and test/lint output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Private runtime data
+orders.csv
+drafts.txt
+run_log.txt
+inbox.sqlite3
+inbox.sqlite3-shm
+inbox.sqlite3-wal
+inbox.txt
+
+# OS metadata
+.DS_Store
+Thumbs.db
