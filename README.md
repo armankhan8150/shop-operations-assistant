@@ -149,7 +149,7 @@ Settings are loaded from `.env`. Defaults are shown below.
 | Variable | Required for | Default | Description |
 |---|---|---|---|
 | `LLM_API_KEY` or `GROQ_API_KEY` | AI processing | None | Provider API key. `LLM_API_KEY` takes precedence if both are set. |
-| `STAFF_PASSWORD` | Staff pages | None | Shared password for the owner workspace. Without it, staff sign-in is unavailable. |
+| `STAFF_PASSWORD` | Staff pages | staff | Shared password for the owner workspace. Without it, staff sign-in is unavailable. |
 | `LLM_BASE_URL` | AI processing | `https://api.groq.com/openai/v1` | OpenAI-compatible API endpoint. |
 | `LLM_MODEL` | AI processing | `openai/gpt-oss-20b` | Chat model name for the configured provider. |
 | `LLM_TIMEOUT_SECONDS` | AI processing | `120` | Timeout for a model request. |
