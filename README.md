@@ -246,4 +246,7 @@ With the project environment activated, run:
 ```bash
 python -m unittest discover -s tests -v
 ```
+---
+## License
 
+MIT License — see [LICENSE](LICENSE) for details.
